@@ -54,3 +54,7 @@ Join our community of developers creating universal apps.
 
 - [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
 - [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+# Monorepo
+
+The existing Expo app is in `apps/mobile`; the FastAPI service is in `apps/backend`, and the Next.js dashboard is in `apps/admin`. See [local development](docs/monorepo.md) for setup, environment variables, and verification commands.
+
